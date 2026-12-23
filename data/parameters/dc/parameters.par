@@ -1,0 +1,16 @@
+2           % sigma
+2048          % nfft
+0.02             % dt
+0.3           % taper
+150           % tb
+1.0           % smth
+0.0           % f1
+0.0           % f2
+0.0          % pmin
+1.0           % pmax
+0.3             % dk
+15           % kc
+0             % source depth 
+0.0            % source region
+1	       % model type: 1.: full 2. use ratio
+2

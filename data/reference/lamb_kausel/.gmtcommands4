@@ -1,0 +1,6 @@
+# GMT common arguments shelf
+-B:time (s):a20f5Swne
+-JX8/10
+-R45.5/130/0.2/2.8
+-jX8/10
+EOF

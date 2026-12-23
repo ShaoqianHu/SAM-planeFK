@@ -1,0 +1,10 @@
+# The drivers run on Linux: keep text files LF on every platform.
+*.sh text eol=lf
+*.py text eol=lf
+*.f90 text eol=lf
+Makefile text eol=lf
+*.par text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
